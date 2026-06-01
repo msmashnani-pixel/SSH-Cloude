@@ -1,0 +1,5 @@
+{
+  "name": "My SSH Server",
+  "build": { "dockerfile": "../Dockerfile" },
+  "forwardPorts": [2222]
+}
